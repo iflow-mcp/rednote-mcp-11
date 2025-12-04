@@ -10,7 +10,6 @@ import { text } from "stream/consumers";
 const server = new McpServer({
   name: "rednote-mcp",
   version: "1.1.0",
-  description: "MCP server for searching and retrieving content from Xiaohongshu (Red Note) platform.",
 });
 
 type ContentBlock =
